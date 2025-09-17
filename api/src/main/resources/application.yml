@@ -1,2 +1,17 @@
-spring.application.name: employee-api
-server.port: 8111
+spring:
+  application:
+    name: employee-api
+
+logging.level.com.reliaquest: DEBUG
+
+server:
+  port: 8111
+  compression:
+    enabled: true
+  cache:
+    type: caffeine
+    cache-name: highestSalary
+
+mock:
+  employees:
+    max: 50
